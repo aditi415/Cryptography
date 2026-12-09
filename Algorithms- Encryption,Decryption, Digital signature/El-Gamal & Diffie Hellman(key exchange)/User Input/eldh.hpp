@@ -1,6 +1,5 @@
 #ifndef ElGamal_DH_HPP
 #define ElGamal_DH_HPP
-
 #include <NTL/ZZ.h>
 #include <iostream>
 
