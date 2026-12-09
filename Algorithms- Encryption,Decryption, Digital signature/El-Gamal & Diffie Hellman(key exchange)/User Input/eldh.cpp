@@ -4,6 +4,7 @@ ZZ ElGamalDH::modExp(const ZZ& base, const ZZ& exp, const ZZ& mod) {
     return PowerMod(base, exp, mod);
 }
 
+
 void ElGamalDH::inputParameters() {
     cout << "\nEnter prime number (p): ";
     cin >> p;
