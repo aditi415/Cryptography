@@ -1,5 +1,6 @@
 #include "ecdlp.hpp"
 
+
 EllipticCurve::EllipticCurve(ZZ _p, ZZ_p _a, ZZ_p _b) {
     p = _p;
     ZZ_p::init(p);
